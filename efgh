@@ -1,0 +1,33 @@
+print("Hello! I am AI Bot. What's your name? : ")
+name = input()
+print(f"Nice to meet you, {name}!")
+
+while True:
+    # 1. Mood-based response
+    mood = input("\nHow are you feeling today? (good/bad/okay) : ").lower()
+
+    if mood == "good" or mood == "great" or mood == "happy":
+        print("I'm glad to hear that! Keep smiling!")
+    elif mood == "bad" or mood == "sad" or mood == "tired":
+        print("I'm sorry to hear that. Hope things get better soon!")
+    else:
+        print("I see. Sometimes it's hard to put feelings into words.")
+
+    # 2. Additional conversation topic (Hobbies)
+    hobby = input("\nWhat is your favorite hobby or activity? : ").lower()
+    if "game" in hobby or "gaming" in hobby:
+        print("Gaming is awesome! What's your favorite game to play?")
+    elif "read" in hobby or "book" in hobby:
+        print("Reading is a great way to explore new worlds!")
+    elif "code" in hobby or "coding" in hobby or "program" in hobby:
+        print("Coding is super cool! You're building an AI right now!")
+    else:
+        print(f"{hobby.capitalize()} sounds like a lot of fun!")
+
+    # 3. Option to continue or exit
+    choice = input("\nWould you like to keep chatting? (yes/no) : ").lower()
+    if choice != "yes" and choice != "y":
+        break
+
+# 4. Personalized farewell
+print(f"\nIt was nice chatting with you, {name}. Goodbye!")
